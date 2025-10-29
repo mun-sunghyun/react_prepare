@@ -1,0 +1,57 @@
+:root {
+  /* Default Mode (375px) - Mobile */
+  --typo-title-size: 24px;
+  --typo-title-lineheight: 32px;
+  --typo-body-size: 14px;
+  --typo-body-lineheight: 20px;
+  --spacing-xl: 24px;
+  --spacing-lg: 12px;
+  --spacing-md: 8px;
+  --spacing-sm: 4px;
+  --grid-columns: 1; /* Tailwind CSS에서 직접 사용하기 어렵지만, 참고용으로 정의 */
+}
+
+/* Tablet (768px) - Tailwind 'sm' */
+@media (min-width: 768px) {
+  :root {
+    --typo-title-size: 28px;
+    --typo-title-lineheight: 36px;
+    --typo-body-size: 14px;
+    --typo-body-lineheight: 20px;
+    --spacing-xl: 32px;
+    --spacing-lg: 16px;
+    --spacing-md: 8px;
+    --spacing-sm: 4px;
+    --grid-columns: 2;
+  }
+}
+
+/* Laptop (1080px) - Tailwind 'md' */
+@media (min-width: 1080px) {
+  :root {
+    --typo-title-size: 36px;
+    --typo-title-lineheight: 44px;
+    --typo-body-size: 16px;
+    --typo-body-lineheight: 24px;
+    --spacing-xl: 48px;
+    --spacing-lg: 24px;
+    --spacing-md: 12px;
+    --spacing-sm: 8px;
+    --grid-columns: 3;
+  }
+}
+
+/* Desktop (1440px) - Tailwind 'lg' */
+@media (min-width: 1440px) {
+  :root {
+    --typo-title-size: 48px;
+    --typo-title-lineheight: 56px;
+    --typo-body-size: 18px;
+    --typo-body-lineheight: 28px;
+    --spacing-xl: 64px;
+    --spacing-lg: 32px;
+    --spacing-md: 16px;
+    --spacing-sm: 8px;
+    --grid-columns: 4;
+  }
+}
