@@ -1,6 +1,9 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: [],
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
   theme: {
     // Tailwind의 기본 브레이크포인트를 오버라이드하여 Figma의 분기점에 맞춥니다.
     // Tailwind는 'min-width'를 기준으로 합니다.
@@ -20,7 +23,19 @@ export default {
           'sans-serif', 
         ], 
         'body':['var(--font-body-family)'],
-      },        
+      },   
+
+      fontWeight: {
+        'thin': '100',      
+        'extralight': '200', 
+        'light': '300',     
+        'normal': '400',    
+        'medium': '500',   
+        'semibold': '600',  
+        'bold': '700',      
+        'extrabold': '800', 
+        'black': '900',     
+      }, 
       // 1. Spacing (여백) 변수 적용
       // Tailwind의 기본 spacing scale을 확장하여 Figma의 'spacing/' 값을 추가합니다.
       // Tailwind에서는 기본적으로 4의 배수를 사용하지만, 여기서는 Figma 값을 그대로 따릅니다.
@@ -53,3 +68,33 @@ export default {
   },
   plugins: [],
 }
+
+// // 1. 기본 타이포그래피 적용 (폰트 패밀리, 크기, 굵기)
+// <h1 class="font-primary text-title font-bold">
+// // font-primary: Inter/Pretendard 폰트 패밀리 적용
+// // text-title: CSS 변수(--typo-title-size, --typo-title-lineheight)에 따른 크기/행 높이 적용 (반응형)
+// // font-bold: 굵기 700 적용
+// 제목입니다
+// </h1>
+
+// // 2. 반응형 여백 적용 (Spacing)
+// <div class="p-md lg:p-xl space-y-lg">
+// // p-md: 기본적으로 padding: var(--spacing-md) 적용 (모바일)
+// // lg:p-xl: 1080px 이상에서 padding: var(--spacing-xl) 적용 (Laptop 이상)
+// // space-y-lg: 수직 간격에 var(--spacing-lg) 적용 (반응형)
+// </div>
+
+// // 3. 반응형 폰트 크기 예시 (자동 전환)
+// <p class="font-primary text-body font-normal">
+// // text-body: 폰트 크기가 자동으로 분기점(sm, md, lg, xl)에 따라 변경됩니다.
+// // 375px: size: 14px, lh: 20px
+// // 1440px: size: 18px, lh: 28px
+// 설명 문구입니다. 화면 크기에 따라 이 텍스트의 크기가 자동으로 바뀝니다.
+// </p>
+
+// // 4. Breakpoint 오버라이드 예시
+// <div class="w-1/2 sm:w-1/3 md:w-1/4">
+// // w-1/2: 0px ~ 479px (기본)
+// // sm:w-1/3: 480px 이상
+// // md:w-1/4: 768px 이상
+// </div>
